@@ -1,6 +1,6 @@
-# 米国株スクリーニング 2026-12-02 (UTC)
+# 米国株スクリーニング 2026-12-03 (UTC)
 
-- 対象: S&P 500 + Nasdaq 100 / スキャン 500 銘柄 → フィルタ通過 499 銘柄
+- 対象: S&P 500 + Nasdaq 100 / スキャン 499 銘柄 → フィルタ通過 498 銘柄
 - フィルタ: 株価≥$5, 20日平均売買代金≥$20M, RSI<78
 - スコア: トレンド30 + モメンタム25 + タイミング25 + ブレイクアウト10 + 出来高10 (満点100)
 
@@ -8,21 +8,21 @@
 
 | # | Ticker | 銘柄名 | セクター | Score | 株価 | 前日比 | 20日 | RSI | 52w高値比 | シグナル |
 |---|--------|--------|----------|-------|------|--------|------|-----|-----------|----------|
-| 1 | **TECH** | Bio-Techne | Health Care | 87 | $72.99 | +0.2% | +0.6% | 64 | +0.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内), 出来高急増+陽線 |
-| 2 | **ABNB** | Airbnb | Consumer Discretionary | 84 | $184.24 | -0.2% | +10.3% | 58 | -3.3% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 3 | **MMM** | 3M | Industrials | 84 | $191.64 | +0.4% | +8.7% | 65 | -0.8% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 4 | **BEN** | Franklin Resources | Financials | 84 | $35.10 | +0.2% | +8.5% | 58 | -3.3% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 5 | **FERG** | Ferguson Enterprises | Industrials | 83 | $259.40 | +0.3% | +7.6% | 60 | -2.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 6 | **BALL** | Ball Corporation | Materials | 82 | $66.68 | +1.0% | +5.8% | 58 | -1.7% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 7 | **SHW** | Sherwin-Williams | Materials | 82 | $359.74 | +1.1% | +5.8% | 59 | -2.5% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 8 | **ICE** | Intercontinental Exchange | Financials | 82 | $180.76 | +1.1% | +5.8% | 67 | +0.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 9 | **MET** | MetLife | Financials | 82 | $101.26 | +0.3% | +0.6% | 54 | -1.6% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 10 | **D** | Dominion Energy | Utilities | 82 | $70.03 | +2.0% | +4.9% | 69 | -1.3% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 11 | **V** | Visa Inc. | Financials | 80 | $432.07 | +1.7% | +3.0% | 62 | -0.8% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 12 | **NSC** | Norfolk Southern | Industrials | 80 | $334.14 | +0.9% | -1.6% | 57 | -4.9% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 13 | **EL** | Estée Lauder Companies (The) | Consumer Staples | 80 | $117.46 | +0.9% | +11.8% | 66 | -0.5% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 14 | **APD** | Air Products | Materials | 79 | $318.46 | +1.2% | +1.8% | 59 | -0.2% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 15 | **UNP** | Union Pacific Corporation | Industrials | 76 | $303.08 | +0.1% | -0.1% | 57 | -2.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 1 | **IEX** | IDEX Corporation | Industrials | 86 | $238.72 | +0.4% | +2.2% | 57 | -0.5% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 2 | **ABNB** | Airbnb | Consumer Discretionary | 82 | $182.18 | -1.2% | +3.3% | 56 | -4.4% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 3 | **BBY** | Best Buy | Consumer Discretionary | 82 | $104.43 | +0.6% | +3.0% | 59 | -1.7% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 4 | **CRWD** | CrowdStrike | Information Technology | 80 | $271.62 | +13.5% | +12.7% | 65 | -2.6% | 終値>SMA50, SMA50>SMA200, RSI 50-70, MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内), 出来高急増+陽線 |
+| 5 | **TECH** | Bio-Techne | Health Care | 80 | $72.99 | +0.0% | +0.6% | 64 | +0.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 6 | **D** | Dominion Energy | Utilities | 79 | $69.83 | -0.2% | +0.1% | 68 | -1.6% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 7 | **ECL** | Ecolab | Materials | 78 | $312.30 | +0.6% | -0.9% | 61 | -0.9% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 8 | **KMI** | Kinder Morgan | Energy | 78 | $33.11 | -1.2% | +5.0% | 59 | -3.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 9 | **MA** | Mastercard | Financials | 78 | $666.83 | -0.8% | -0.9% | 61 | -0.9% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 10 | **BALL** | Ball Corporation | Materials | 78 | $66.45 | +0.1% | -1.1% | 58 | -2.1% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 11 | **MMM** | 3M | Industrials | 78 | $190.97 | -0.5% | -1.1% | 63 | -1.1% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 12 | **URI** | United Rentals | Industrials | 78 | $1169.00 | +3.9% | +4.2% | 61 | -2.3% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 13 | **EL** | Estée Lauder Companies (The) | Consumer Staples | 77 | $116.13 | -1.4% | +4.0% | 63 | -1.6% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 14 | **V** | Visa Inc. | Financials | 77 | $430.33 | -0.6% | -1.2% | 60 | -1.2% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 15 | **HUM** | Humana | Health Care | 77 | $431.75 | -0.1% | +3.4% | 56 | -6.4% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド |
 
 ---
 *本レポートはテクニカル指標に基づく機械的スクリーニングであり、投資助言ではありません。売買判断はご自身の責任で行ってください。*
