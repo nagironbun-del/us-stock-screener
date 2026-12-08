@@ -1,6 +1,6 @@
-# 米国株スクリーニング 2026-12-05 (UTC)
+# 米国株スクリーニング 2026-12-08 (UTC)
 
-- 対象: S&P 500 + Nasdaq 100 / スキャン 498 銘柄 → フィルタ通過 497 銘柄
+- 対象: S&P 500 + Nasdaq 100 / スキャン 499 銘柄 → フィルタ通過 499 銘柄
 - フィルタ: 株価≥$5, 20日平均売買代金≥$20M, RSI<78
 - スコア: トレンド30 + モメンタム25 + タイミング25 + ブレイクアウト10 + 出来高10 (満点100)
 
@@ -8,21 +8,21 @@
 
 | # | Ticker | 銘柄名 | セクター | Score | 株価 | 前日比 | 20日 | RSI | 52w高値比 | シグナル |
 |---|--------|--------|----------|-------|------|--------|------|-----|-----------|----------|
-| 1 | **WAB** | Wabtec | Industrials | 88 | $298.66 | -1.1% | +7.4% | 56 | -2.1% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 2 | **IEX** | IDEX Corporation | Industrials | 87 | $236.56 | -0.9% | +6.3% | 55 | -1.4% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 3 | **EMR** | Emerson Electric | Industrials | 84 | $166.98 | -1.5% | +3.1% | 55 | -1.9% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 4 | **EW** | Edwards Lifesciences | Health Care | 82 | $107.67 | +2.6% | +6.8% | 68 | +0.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内), 出来高急増+陽線 |
-| 5 | **COR** | Cencora | Health Care | 82 | $358.81 | +1.9% | +5.8% | 61 | -3.1% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 6 | **HST** | Host Hotels & Resorts | Real Estate | 81 | $25.80 | +0.5% | +4.8% | 60 | -1.2% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 7 | **RVTY** | Revvity | Health Care | 81 | $157.53 | +1.1% | +4.4% | 55 | -5.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 8 | **TMO** | Thermo Fisher Scientific | Health Care | 80 | $705.92 | +1.6% | +4.3% | 56 | -2.2% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 9 | **CPAY** | Corpay | Financials | 80 | $465.63 | +0.4% | +4.2% | 64 | +0.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 10 | **CSX** | CSX Corporation | Industrials | 80 | $52.36 | -0.6% | +3.3% | 59 | -1.1% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 11 | **APD** | Air Products | Materials | 79 | $318.48 | -1.6% | +2.9% | 57 | -1.6% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 12 | **PFE** | Pfizer | Health Care | 79 | $28.86 | +1.9% | -2.0% | 53 | -4.9% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 13 | **ECL** | Ecolab | Materials | 79 | $313.33 | +0.3% | +2.5% | 62 | -0.5% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 14 | **NUE** | Nucor | Materials | 79 | $274.16 | +4.3% | +11.6% | 62 | -1.3% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 15 | **V** | Visa Inc. | Financials | 79 | $430.97 | +0.1% | +2.2% | 61 | -1.1% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 1 | **DD** | DuPont | Industrials | 83 | $157.46 | -2.0% | +7.9% | 61 | -2.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 2 | **COR** | Cencora | Health Care | 83 | $357.88 | -0.3% | +7.5% | 60 | -3.4% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 3 | **KHC** | Kraft Heinz | Consumer Staples | 83 | $25.68 | +0.5% | +6.0% | 59 | -4.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, MACDブルクロス, 52週高値圏(-5%以内), 出来高急増+陽線 |
+| 4 | **CSX** | CSX Corporation | Industrials | 82 | $51.68 | -1.3% | +5.5% | 54 | -2.4% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 5 | **HST** | Host Hotels & Resorts | Real Estate | 82 | $25.85 | +0.2% | +5.0% | 61 | -1.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 6 | **NSC** | Norfolk Southern | Industrials | 82 | $334.78 | -1.2% | +4.6% | 56 | -4.8% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 7 | **SJM** | J.M. Smucker Company (The) | Consumer Staples | 82 | $135.16 | -0.7% | +4.4% | 59 | -0.7% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 8 | **BDX** | Becton Dickinson | Health Care | 81 | $219.91 | +1.1% | +3.8% | 64 | -0.6% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内), 出来高急増+陽線 |
+| 9 | **UNP** | Union Pacific Corporation | Industrials | 81 | $299.25 | -1.0% | +3.6% | 54 | -2.8% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 10 | **TRV** | Travelers Companies (The) | Financials | 81 | $408.73 | +0.2% | +3.4% | 59 | -0.1% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 11 | **MA** | Mastercard | Financials | 80 | $674.55 | +1.0% | +3.3% | 64 | +0.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 12 | **ICE** | Intercontinental Exchange | Financials | 80 | $178.01 | +0.9% | +3.3% | 60 | -1.4% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内), 出来高急増+陽線 |
+| 13 | **MSCI** | MSCI | Financials | 80 | $659.60 | -0.2% | +3.2% | 60 | -1.9% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 14 | **IEX** | IDEX Corporation | Industrials | 80 | $233.68 | -1.2% | +2.9% | 51 | -2.6% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 15 | **V** | Visa Inc. | Financials | 80 | $433.56 | +0.6% | +2.8% | 62 | -0.5% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
 
 ---
 *本レポートはテクニカル指標に基づく機械的スクリーニングであり、投資助言ではありません。売買判断はご自身の責任で行ってください。*
