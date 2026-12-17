@@ -1,4 +1,4 @@
-# 米国株スクリーニング 2026-12-16 (UTC)
+# 米国株スクリーニング 2026-12-17 (UTC)
 
 - 対象: S&P 500 + Nasdaq 100 / スキャン 500 銘柄 → フィルタ通過 500 銘柄
 - フィルタ: 株価≥$5, 20日平均売買代金≥$20M, RSI<78
@@ -8,21 +8,21 @@
 
 | # | Ticker | 銘柄名 | セクター | Score | 株価 | 前日比 | 20日 | RSI | 52w高値比 | シグナル |
 |---|--------|--------|----------|-------|------|--------|------|-----|-----------|----------|
-| 1 | **AMT** | American Tower | Real Estate | 91 | $189.51 | +0.2% | -1.1% | 56 | -2.7% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内), 出来高急増+陽線 |
-| 2 | **HAS** | Hasbro | Consumer Discretionary | 81 | $117.73 | -0.9% | -1.8% | 57 | -4.5% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 3 | **SNPS** | Synopsys | Information Technology | 77 | $453.55 | +4.3% | -0.4% | 55 | -15.2% | 終値>SMA50, SMA50>SMA200, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 出来高急増+陽線 |
-| 4 | **YUM** | Yum! Brands | Consumer Discretionary | 74 | $170.50 | +0.8% | +6.2% | 68 | +0.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 52週高値圏(-5%以内), 出来高急増+陽線 |
-| 5 | **VRSN** | Verisign | Information Technology | 74 | $328.19 | +1.1% | +5.1% | 58 | -2.7% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内) |
-| 6 | **MSI** | Motorola Solutions | Information Technology | 74 | $554.59 | +1.0% | +4.4% | 65 | -2.2% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内) |
-| 7 | **WELL** | Welltower | Real Estate | 74 | $253.83 | +1.0% | +3.8% | 62 | -0.3% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内) |
-| 8 | **ZBH** | Zimmer Biomet | Health Care | 74 | $106.33 | -0.3% | +3.0% | 53 | -3.7% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内) |
-| 9 | **EXPD** | Expeditors International | Industrials | 73 | $199.36 | -0.9% | +2.8% | 50 | -4.1% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内) |
-| 10 | **AMGN** | Amgen | Health Care | 73 | $474.83 | +0.5% | +2.6% | 56 | -2.2% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内) |
-| 11 | **INCY** | Incyte | Health Care | 73 | $123.46 | +5.9% | +2.1% | 58 | -5.0% | 終値>SMA50, SMA50>SMA200, RSI 50-70, MACDブルクロス, 52週高値圏(-5%以内), 出来高急増+陽線 |
-| 12 | **PG** | Procter & Gamble | Consumer Staples | 73 | $172.72 | -0.2% | +1.7% | 56 | -2.5% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内) |
-| 13 | **LH** | Labcorp | Health Care | 73 | $375.32 | -0.7% | +1.5% | 55 | -2.9% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内) |
-| 14 | **DGX** | Quest Diagnostics | Health Care | 73 | $262.49 | -0.7% | +1.1% | 51 | -3.4% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内) |
-| 15 | **V** | Visa Inc. | Financials | 72 | $428.69 | -0.2% | +0.7% | 55 | -2.5% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内) |
+| 1 | **AMGN** | Amgen | Health Care | 82 | $466.91 | +0.6% | +2.5% | 51 | -3.8% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内), 出来高急増+陽線 |
+| 2 | **DHR** | Danaher Corporation | Health Care | 82 | $231.24 | +4.2% | +2.4% | 54 | -3.9% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内), 出来高急増+陽線 |
+| 3 | **PG** | Procter & Gamble | Consumer Staples | 81 | $172.78 | +0.5% | +0.6% | 56 | -2.4% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内), 出来高急増+陽線 |
+| 4 | **CPAY** | Corpay | Financials | 80 | $450.02 | +4.0% | -0.5% | 53 | -3.4% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内), 出来高急増+陽線 |
+| 5 | **BIIB** | Biogen | Health Care | 75 | $298.86 | +1.5% | +19.2% | 65 | -3.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 52週高値圏(-5%以内), 出来高急増+陽線 |
+| 6 | **LYV** | Live Nation Entertainment | Communication Services | 74 | $192.51 | -0.4% | +9.2% | 63 | -1.7% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内) |
+| 7 | **DIS** | Walt Disney Company (The) | Communication Services | 74 | $126.24 | -1.9% | +8.8% | 54 | -4.5% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内) |
+| 8 | **VRSN** | Verisign | Information Technology | 74 | $327.73 | +1.1% | +7.2% | 57 | -2.9% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内) |
+| 9 | **CDW** | CDW Corporation | Information Technology | 74 | $173.81 | +2.0% | +7.0% | 53 | -5.6% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 出来高急増+陽線 |
+| 10 | **REGN** | Regeneron Pharmaceuticals | Health Care | 74 | $1022.52 | +1.2% | +6.9% | 61 | -3.6% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内) |
+| 11 | **WAT** | Waters Corporation | Health Care | 74 | $480.32 | +4.3% | +6.8% | 58 | -1.3% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内) |
+| 12 | **AMT** | American Tower | Real Estate | 74 | $195.61 | +2.1% | +6.8% | 64 | +0.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 52週高値圏(-5%以内), 出来高急増+陽線 |
+| 13 | **A** | Agilent Technologies | Health Care | 74 | $183.41 | +4.5% | +6.5% | 57 | -0.8% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内) |
+| 14 | **RVTY** | Revvity | Health Care | 74 | $156.16 | +6.3% | +5.7% | 55 | -5.8% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 出来高急増+陽線 |
+| 15 | **DGX** | Quest Diagnostics | Health Care | 73 | $268.56 | +2.2% | +4.8% | 60 | -1.1% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), 52週高値圏(-5%以内) |
 
 ---
 *本レポートはテクニカル指標に基づく機械的スクリーニングであり、投資助言ではありません。売買判断はご自身の責任で行ってください。*
