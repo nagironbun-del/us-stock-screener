@@ -1,6 +1,6 @@
-# 米国株スクリーニング 2026-12-24 (UTC)
+# 米国株スクリーニング 2026-12-25 (UTC)
 
-- 対象: S&P 500 + Nasdaq 100 / スキャン 500 銘柄 → フィルタ通過 500 銘柄
+- 対象: S&P 500 + Nasdaq 100 / スキャン 499 銘柄 → フィルタ通過 499 銘柄
 - フィルタ: 株価≥$5, 20日平均売買代金≥$20M, RSI<78
 - スコア: トレンド30 + モメンタム25 + タイミング25 + ブレイクアウト10 + 出来高10 (満点100)
 
@@ -8,21 +8,21 @@
 
 | # | Ticker | 銘柄名 | セクター | Score | 株価 | 前日比 | 20日 | RSI | 52w高値比 | シグナル |
 |---|--------|--------|----------|-------|------|--------|------|-----|-----------|----------|
-| 1 | **BRK-B** | Berkshire Hathaway | Financials | 84 | $585.42 | +0.2% | +1.4% | 63 | -1.3% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 2 | **GD** | General Dynamics | Industrials | 82 | $379.17 | +0.2% | +7.9% | 61 | -3.8% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 3 | **TDY** | Teledyne Technologies | Information Technology | 82 | $669.94 | -0.9% | +7.7% | 57 | -3.1% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 4 | **V** | Visa Inc. | Financials | 81 | $440.76 | +0.5% | +5.8% | 63 | +0.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 5 | **VMRK** | Vivmark Residential | Real Estate | 81 | $67.56 | +1.3% | +4.5% | 66 | -2.5% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 6 | **WAT** | Waters Corporation | Health Care | 80 | $481.98 | +0.1% | +4.3% | 57 | -1.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 7 | **CPAY** | Corpay | Financials | 80 | $465.88 | +0.4% | +4.0% | 58 | -1.2% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 8 | **DRI** | Darden Restaurants | Consumer Discretionary | 79 | $243.34 | -0.1% | +1.3% | 60 | -0.8% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 9 | **NUE** | Nucor | Materials | 78 | $274.08 | +1.7% | +10.5% | 61 | -1.3% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 10 | **OKE** | Oneok | Energy | 78 | $93.24 | +0.9% | +10.0% | 60 | -3.3% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 11 | **A** | Agilent Technologies | Health Care | 78 | $183.83 | -0.2% | +0.2% | 55 | -1.6% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 12 | **KMI** | Kinder Morgan | Energy | 77 | $33.58 | +1.0% | +8.0% | 62 | -1.6% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 13 | **CTAS** | Cintas | Industrials | 77 | $225.12 | +0.4% | -0.3% | 55 | -1.5% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 14 | **CAH** | Cardinal Health | Health Care | 77 | $278.11 | +1.0% | -0.6% | 64 | -2.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 15 | **EMR** | Emerson Electric | Industrials | 76 | $164.40 | +1.6% | +4.7% | 55 | -3.4% | 終値>SMA50, SMA50>SMA200, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 1 | **BRK-B** | Berkshire Hathaway | Financials | 84 | $587.84 | +0.4% | +1.5% | 64 | -0.9% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 2 | **NDAQ** | Nasdaq, Inc. | Financials | 82 | $115.11 | +0.8% | +7.8% | 65 | -0.8% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 3 | **D** | Dominion Energy | Utilities | 82 | $66.98 | +0.5% | -0.5% | 56 | -4.7% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 4 | **ABBV** | AbbVie | Health Care | 82 | $292.62 | +0.6% | -0.6% | 57 | -2.6% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 5 | **WAT** | Waters Corporation | Health Care | 82 | $486.12 | +0.9% | +6.9% | 59 | -0.2% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 6 | **TDY** | Teledyne Technologies | Information Technology | 81 | $667.25 | -0.4% | +6.1% | 55 | -3.5% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 7 | **GD** | General Dynamics | Industrials | 81 | $381.32 | +0.6% | +5.8% | 63 | -3.2% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 8 | **XEL** | Xcel Energy | Utilities | 81 | $80.22 | +1.0% | -1.1% | 57 | -2.7% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 9 | **ITW** | Illinois Tool Works | Industrials | 81 | $281.11 | +0.8% | -1.4% | 54 | -4.8% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 10 | **ALL** | Allstate | Financials | 80 | $264.27 | +1.3% | -2.2% | 57 | -3.2% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 11 | **A** | Agilent Technologies | Health Care | 80 | $185.35 | +0.8% | +3.9% | 58 | -0.8% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 12 | **UPS** | United Parcel Service | Industrials | 80 | $115.13 | +1.0% | +3.3% | 61 | -3.4% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 13 | **PGR** | Progressive Corporation | Financials | 79 | $230.46 | +1.3% | -3.5% | 55 | -3.6% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 14 | **DRI** | Darden Restaurants | Consumer Discretionary | 79 | $244.86 | +0.6% | +1.5% | 61 | -0.2% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 15 | **MCK** | McKesson | Health Care | 79 | $1092.86 | +0.6% | +1.5% | 61 | -1.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
 
 ---
 *本レポートはテクニカル指標に基づく機械的スクリーニングであり、投資助言ではありません。売買判断はご自身の責任で行ってください。*
