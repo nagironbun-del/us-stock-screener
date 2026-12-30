@@ -1,4 +1,4 @@
-# 米国株スクリーニング 2026-12-29 (UTC)
+# 米国株スクリーニング 2026-12-30 (UTC)
 
 - 対象: S&P 500 + Nasdaq 100 / スキャン 500 銘柄 → フィルタ通過 500 銘柄
 - フィルタ: 株価≥$5, 20日平均売買代金≥$20M, RSI<78
@@ -8,21 +8,21 @@
 
 | # | Ticker | 銘柄名 | セクター | Score | 株価 | 前日比 | 20日 | RSI | 52w高値比 | シグナル |
 |---|--------|--------|----------|-------|------|--------|------|-----|-----------|----------|
-| 1 | **SJM** | J.M. Smucker Company (The) | Consumer Staples | 86 | $130.72 | +0.6% | +3.0% | 54 | -4.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 2 | **MO** | Altria | Consumer Staples | 85 | $77.56 | +1.6% | +2.3% | 59 | -0.7% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 3 | **NSC** | Norfolk Southern | Industrials | 85 | $334.63 | +0.7% | +2.2% | 60 | -4.8% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 4 | **BRK-B** | Berkshire Hathaway | Financials | 84 | $589.19 | +0.2% | +1.4% | 65 | -0.6% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 5 | **ABBV** | AbbVie | Health Care | 83 | $293.21 | +0.2% | +0.5% | 58 | -2.4% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 6 | **D** | Dominion Energy | Utilities | 83 | $67.18 | +0.3% | -0.2% | 57 | -4.4% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 7 | **ITW** | Illinois Tool Works | Industrials | 82 | $282.54 | +0.5% | -0.6% | 56 | -4.4% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 8 | **SO** | Southern Company | Utilities | 82 | $94.43 | +0.1% | -0.6% | 58 | -2.3% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 9 | **SBUX** | Starbucks | Consumer Discretionary | 82 | $107.89 | +1.2% | -0.8% | 57 | -1.9% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 10 | **WEC** | WEC Energy Group | Utilities | 82 | $117.90 | +0.0% | -1.0% | 59 | -1.2% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 11 | **NDAQ** | Nasdaq, Inc. | Financials | 82 | $114.51 | -0.5% | +5.2% | 63 | -1.3% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 12 | **ECL** | Ecolab | Materials | 82 | $306.30 | -0.2% | -1.5% | 55 | -2.5% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 13 | **GD** | General Dynamics | Industrials | 82 | $380.61 | -0.2% | +4.7% | 62 | -3.4% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
-| 14 | **XEL** | Xcel Energy | Utilities | 82 | $79.64 | +0.0% | -1.5% | 57 | -2.6% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
-| 15 | **BALL** | Ball Corporation | Materials | 81 | $65.30 | +0.8% | -2.3% | 55 | -3.8% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 1 | **MO** | Altria | Consumer Staples | 86 | $77.78 | +0.3% | +3.2% | 60 | -0.5% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 2 | **BRK-B** | Berkshire Hathaway | Financials | 86 | $590.88 | +0.3% | +2.9% | 66 | -0.3% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 3 | **NSC** | Norfolk Southern | Industrials | 85 | $334.79 | +0.0% | +2.4% | 60 | -4.8% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 4 | **OMC** | Omnicom Group | Communication Services | 84 | $91.10 | +0.6% | +1.6% | 58 | -3.1% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 5 | **ABBV** | AbbVie | Health Care | 84 | $295.04 | +0.6% | +1.4% | 60 | -1.7% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 6 | **PGR** | Progressive Corporation | Financials | 83 | $232.33 | +0.5% | +0.3% | 58 | -2.8% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 7 | **SJM** | J.M. Smucker Company (The) | Consumer Staples | 83 | $130.27 | -0.3% | -0.1% | 53 | -4.3% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 8 | **BALL** | Ball Corporation | Materials | 83 | $65.77 | +0.7% | -0.2% | 58 | -3.1% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 9 | **NDAQ** | Nasdaq, Inc. | Financials | 82 | $115.51 | +0.9% | +5.9% | 65 | -0.4% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
+| 10 | **WEC** | WEC Energy Group | Utilities | 82 | $117.61 | -0.2% | -0.2% | 57 | -1.4% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 11 | **SO** | Southern Company | Utilities | 82 | $94.09 | -0.4% | -0.3% | 55 | -2.7% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 12 | **KIM** | Kimco Realty | Real Estate | 82 | $25.18 | +0.1% | -0.4% | 57 | -2.3% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 13 | **ALL** | Allstate | Financials | 82 | $264.74 | +0.4% | -0.5% | 57 | -3.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 14 | **XEL** | Xcel Energy | Utilities | 82 | $79.73 | +0.1% | -0.6% | 57 | -2.5% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, RSIリバウンド, 52週高値圏(-5%以内) |
+| 15 | **COR** | Cencora | Health Care | 82 | $366.76 | +0.4% | +5.1% | 64 | -1.0% | 終値>SMA50, SMA50>SMA200, SMA50上向き, RSI 50-70, 押し目(MA近接), MACDブルクロス, 52週高値圏(-5%以内) |
 
 ---
 *本レポートはテクニカル指標に基づく機械的スクリーニングであり、投資助言ではありません。売買判断はご自身の責任で行ってください。*
